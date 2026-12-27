@@ -160,8 +160,8 @@ class AinestraHermesPluginTests(unittest.TestCase):
         manifest_text = (ROOT / "ainestra" / "plugin.yaml").read_text(encoding="utf-8")
         self.assertIn("name: ainestra", manifest_text)
         self.assertIn("kind: model-provider", manifest_text)
-        self.assertIn("version: 1.0.0", manifest_text)
-        self.assertIn("requires_hermes: \">=1.0.6\"", manifest_text)
+        self.assertIn("version: 1.0.1", manifest_text)
+        self.assertIn("requires_hermes: \">=1.1.0\"", manifest_text)
         self.assertIn("name: AINESTRA_API_KEY", manifest_text)
 
 
